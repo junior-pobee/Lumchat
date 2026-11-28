@@ -350,3 +350,6 @@ body::after{content:"";position:fixed;z-index:0;pointer-events:none;top:-35vh;bo
 body.light{background:#e6f2f4!important;color:#12232a}
 body.light::before{background:linear-gradient(112deg,#e1f8f1 0%,#d5eee9 49.8%,#dceaff 50.2%,#edf3ff 100%)}
 body.light::after{background:linear-gradient(transparent,#159d83aa 28%,#477fdbaa 72%,transparent);box-shadow:0 0 25px #159d8344}
+
+#authForm .auth-field:has(#authEmail){grid-column:1!important;grid-row:2!important}
+#authForm .auth-field:has(#authPassword){grid-column:2!important;grid-row:2!important}
