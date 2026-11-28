@@ -352,3 +352,40 @@ body:not(.light) .market-ad-composer .text-field{background:#202c33!important;co
 body:not(.light) .main-panel{background-color:var(--wa-wall)!important;background-image:var(--lumcor-wallpaper)!important;background-repeat:repeat!important;background-position:0 0!important;background-size:260px 260px!important}
 body.light .main-panel{background-color:#efeae2!important;background-image:var(--lumcor-wallpaper)!important;background-repeat:repeat!important;background-position:0 0!important;background-size:260px 260px!important}
 #appShell>.main-panel{background-image:var(--lumcor-wallpaper)!important;background-repeat:repeat!important;background-position:0 0!important;background-size:260px 260px!important}
+
+
+#appShell .chat-filters{display:flex!important;flex-wrap:nowrap!important;align-items:center!important;gap:9px!important;padding:10px 12px 14px!important;overflow-x:auto!important}
+#appShell .chat-filters .filter-chip{height:38px!important;min-height:38px!important;padding:0 17px!important;border-radius:999px!important;border:1px solid var(--line,#d8e1e5)!important;background:var(--panel,#fff)!important;color:var(--text,#24343b)!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;font-size:13px!important;font-weight:700!important;line-height:1!important;box-shadow:0 2px 8px rgba(0,0,0,.06)!important;transition:background .18s,border-color .18s,color .18s,transform .18s!important;white-space:nowrap!important}
+#appShell .chat-filters .filter-chip:active{transform:scale(.96)!important}
+#appShell .chat-filters .filter-chip.active{background:#0a8f70!important;border-color:#0a8f70!important;color:#fff!important}
+#appShell .chat-filters .filter-add{width:38px!important;min-width:38px!important;padding:0!important;font-size:21px!important;font-weight:500!important}
+#appShell .chat-filters .filter-settings{width:42px!important;min-width:42px!important;padding:0!important;font-size:18px!important;margin-left:auto!important}
+body:not(.light) #appShell .chat-filters .filter-chip{background:#18232b!important;color:#f2f6f8!important;border-color:#34444e!important}
+body:not(.light) #appShell .chat-filters .filter-chip.active{background:#0b725b!important;color:#fff!important;border-color:#0b725b!important}
+body.light #appShell .chat-filters .filter-chip{background:#fff!important;color:#24343b!important;border-color:#dce5e8!important}
+body.light #appShell .chat-filters .filter-chip.active{background:#0a8f70!important;color:#fff!important;border-color:#0a8f70!important}
+body:not(.light) #appShell>.app-rail .rail-button,body:not(.light) #appShell .mobile-nav-item{color:#f4f7f8!important}
+body:not(.light) #appShell>.app-rail .rail-button svg,body:not(.light) #appShell .mobile-nav-item svg{stroke:#f4f7f8!important;fill:none!important}
+body:not(.light) #appShell>.app-rail .rail-button.active{background:#18352f!important;border-color:#236b59!important;color:#8de1c0!important}
+body.light #appShell>.app-rail .rail-button,body.light #appShell .mobile-nav-item{color:#24343b!important}
+body.light #appShell>.app-rail .rail-button svg,body.light #appShell .mobile-nav-item svg{stroke:#24343b!important;fill:none!important}
+#appShell .conversation{background:transparent!important;color:var(--text)!important}
+#appShell .conversation-header,#appShell .message-area,#appShell .composer-wrap{background:transparent!important;color:var(--text)!important}
+#appShell .conversation-header strong,#appShell .conversation-header span,#appShell .message-area,#appShell .date-divider,#appShell .message-text{color:var(--text)!important}
+#appShell .composer-wrap{display:block!important;position:relative!important;width:100%!important;min-width:0!important;flex:0 0 auto!important;padding:12px 16px calc(12px + env(safe-area-inset-bottom))!important;background:var(--panel-2,#f0f2f5)!important;border-top:1px solid var(--line)!important;z-index:5!important}
+#appShell .composer{display:flex!important;align-items:flex-end!important;gap:8px!important;width:100%!important;min-width:0!important;min-height:52px!important;padding:8px 10px!important;border-radius:26px!important;background:var(--panel,#fff)!important;border:1px solid var(--line)!important;color:var(--text)!important;box-shadow:0 2px 12px rgba(0,0,0,.08)!important}
+#appShell #messageInput{display:block!important;visibility:visible!important;opacity:1!important;flex:1 1 auto!important;width:100%!important;min-width:0!important;min-height:38px!important;max-height:130px!important;height:auto!important;padding:10px 8px!important;resize:none!important;overflow-y:auto!important;background:transparent!important;color:var(--text)!important;border:0!important;outline:none!important;font-size:15px!important;line-height:1.45!important}
+#appShell #messageInput::placeholder{color:var(--muted,#71818a)!important;opacity:1!important}
+#appShell .composer .icon-button{flex:0 0 38px!important;width:38px!important;height:38px!important;min-width:38px!important;min-height:38px!important;border-radius:50%!important;background:transparent!important;color:var(--text)!important;display:grid!important;place-items:center!important}
+#appShell .send-button{flex:0 0 40px!important;width:40px!important;height:40px!important;min-width:40px!important;min-height:40px!important;border-radius:50%!important;background:#0a8f70!important;color:white!important;display:grid!important;place-items:center!important}
+#appShell .composer-hint{display:none!important}
+body:not(.light) #appShell .composer-wrap{background:#101a20!important;border-color:#27343b!important}
+body:not(.light) #appShell .composer{background:#1c2931!important;border-color:#364650!important}
+body:not(.light) #appShell #messageInput,body:not(.light) #appShell #messageInput::placeholder{color:#f1f5f7!important}
+body.light #appShell .composer-wrap{background:#f0f3f5!important;border-color:#e0e7e9!important}
+body.light #appShell .composer{background:#fff!important;border-color:#dce5e8!important}
+body.light #appShell #messageInput{color:#16252b!important}
+body.light #appShell #messageInput::placeholder{color:#73838b!important}
+body:not(.light) #appShell .chat-item,body:not(.light) #appShell .chat-item *{color:#e9edef!important}
+body.light #appShell .chat-item,body.light #appShell .chat-item *{color:#15252b!important}
+@media(max-width:680px){#appShell .composer-wrap{padding:8px 8px calc(8px + env(safe-area-inset-bottom))!important}#appShell .composer{min-height:48px!important;padding:5px 7px!important}#appShell #messageInput{font-size:16px!important;min-height:38px!important}}
