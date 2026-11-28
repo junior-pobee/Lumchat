@@ -389,3 +389,29 @@ body.light #appShell #messageInput::placeholder{color:#73838b!important}
 body:not(.light) #appShell .chat-item,body:not(.light) #appShell .chat-item *{color:#e9edef!important}
 body.light #appShell .chat-item,body.light #appShell .chat-item *{color:#15252b!important}
 @media(max-width:680px){#appShell .composer-wrap{padding:8px 8px calc(8px + env(safe-area-inset-bottom))!important}#appShell .composer{min-height:48px!important;padding:5px 7px!important}#appShell #messageInput{font-size:16px!important;min-height:38px!important}}
+
+.conversation,.conversation-header,.message-area,.composer-wrap,.composer,.message-bubble,.message-meta,.date-divider span,.conversation-person,.conversation-tools{backdrop-filter:none!important;filter:none!important;text-shadow:none!important}
+body.light .conversation{background:#f3f7f8!important;color:#182c35!important}
+body.light .conversation-header{background:#fff!important;color:#182c35!important;border-color:#dfe5e8!important}
+body.light .conversation-header *{color:#182c35!important}
+body.light .message-area{background-color:#efeae2!important;background-image:radial-gradient(#7c8b870b 1px,transparent 1px)!important;color:#182c35!important}
+body.light .message-bubble,body.light .message-row:not(.mine) .message-bubble{background:#fff!important;color:#111b21!important;border:1px solid #e6e9eb!important}
+body.light .message-row.mine .message-bubble,body.light .mine .message-bubble{background:#d9fdd3!important;color:#111b21!important;border-color:#c8eac2!important}
+body.light .message-meta{color:#667781!important}
+body.light .date-divider span{background:#e4e9e8!important;color:#46575c!important}
+body.light .composer-wrap{background:#f0f2f5!important;color:#111b21!important;border-color:#e1e6e8!important}
+body.light .composer{background:#fff!important;border:1px solid #dfe5e8!important}
+body.light .composer textarea,body.light .composer textarea::placeholder{color:#111b21!important;opacity:1!important}
+body.light .composer svg,body.light .conversation-tools svg,body.light .conversation-header .icon-button{color:#182c35!important;stroke:currentColor!important}
+body:not(.light) .conversation{background:#0d151d!important;color:#eaf1f6!important}
+body:not(.light) .conversation-header{background:#111e29!important;color:#eaf1f6!important;border-color:rgba(208,226,239,.09)!important}
+body:not(.light) .conversation-header *{color:#eaf1f6!important}
+body:not(.light) .message-area{background-color:#0d151d!important;color:#eaf1f6!important;background-image:radial-gradient(#8ca7b010 1px,transparent 1px)!important}
+body:not(.light) .message-row:not(.mine) .message-bubble{background:#1b2b38!important;color:#eaf1f6!important;border:1px solid rgba(208,226,239,.12)!important}
+body:not(.light) .message-row.mine .message-bubble{background:#173d37!important;color:#eaf1f6!important;border-color:#58d6b026!important}
+body:not(.light) .message-meta{color:#a5b5c1!important}
+body:not(.light) .date-divider span{background:#172633!important;color:#c2d0da!important}
+body:not(.light) .composer-wrap{background:#111e29!important;color:#eaf1f6!important;border-color:rgba(208,226,239,.09)!important}
+body:not(.light) .composer{background:#172633!important;border:1px solid rgba(208,226,239,.12)!important}
+body:not(.light) .composer textarea,body:not(.light) .composer textarea::placeholder{color:#eaf1f6!important;opacity:1!important}
+body:not(.light) .composer svg,body:not(.light) .conversation-tools svg,body:not(.light) .conversation-header .icon-button{color:#eaf1f6!important;stroke:currentColor!important}
