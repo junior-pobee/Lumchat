@@ -415,3 +415,46 @@ body:not(.light) .composer-wrap{background:#111e29!important;color:#eaf1f6!impor
 body:not(.light) .composer{background:#172633!important;border:1px solid rgba(208,226,239,.12)!important}
 body:not(.light) .composer textarea,body:not(.light) .composer textarea::placeholder{color:#eaf1f6!important;opacity:1!important}
 body:not(.light) .composer svg,body:not(.light) .conversation-tools svg,body:not(.light) .conversation-header .icon-button{color:#eaf1f6!important;stroke:currentColor!important}
+
+#appShell .main-panel{background-color:var(--bg)!important;background-image:none!important;color:var(--text)!important}
+#appShell .conversation{background:var(--bg)!important;color:var(--text)!important}
+#appShell .conversation-header{background:var(--panel)!important;color:var(--text)!important;border-bottom:1px solid var(--line)!important}
+#appShell .conversation-header .conversation-person,#appShell .conversation-header .conversation-tools{color:var(--text)!important}
+#appShell .conversation-header strong,#appShell .conversation-header span,#appShell .conversation-header button,#appShell .conversation-header button svg{color:var(--text)!important;stroke:currentColor!important}
+#appShell .conversation-header .icon-button{background:var(--panel-2)!important;border:1px solid var(--line)!important;color:var(--text)!important}
+#appShell .conversation-header .icon-button:hover{background:var(--bubble)!important}
+#appShell .message-area{background-color:var(--bg)!important;background-image:none!important;color:var(--text)!important}
+#appShell .date-divider span{background:var(--panel-2)!important;color:var(--muted)!important;border:1px solid var(--line)!important}
+#appShell .message-row:not(.mine) .message-bubble{background:var(--bubble)!important;color:var(--text)!important;border:1px solid var(--line)!important}
+#appShell .message-row.mine .message-bubble{background:var(--accent-dark)!important;color:var(--text)!important;border:1px solid var(--line)!important}
+#appShell .message-meta{color:var(--muted)!important}
+#appShell .composer-wrap{background:var(--panel)!important;color:var(--text)!important;border-top:1px solid var(--line)!important}
+#appShell .composer{background:var(--panel-2)!important;border:1px solid var(--line)!important;color:var(--text)!important}
+#appShell #messageInput,#appShell #messageInput::placeholder{color:var(--text)!important}
+#appShell .composer .icon-button{background:transparent!important;color:var(--text)!important}
+#appShell .conversation svg{stroke:currentColor!important}
+body.light #appShell .main-panel,body.light #appShell .conversation{--bg:#f3f7f8;--panel:#fff;--panel-2:#f0f5f5;--line:rgba(25,53,65,.1);--muted:#71838b;--text:#182c35;--accent:#169b7a;--accent-dark:#d9f2e9;--bubble:#fff;background-color:#f3f7f8!important;background-image:none!important;color:#182c35!important}
+body.light #appShell .conversation-header{background:#fff!important;color:#182c35!important;border-color:#dfe5e8!important}
+body.light #appShell .conversation-header strong,body.light #appShell .conversation-header span,body.light #appShell .conversation-header button{color:#182c35!important}
+body.light #appShell .conversation-header .icon-button{background:#f0f5f5!important;border-color:#dfe5e8!important;color:#182c35!important}
+body.light #appShell .message-area{background:#f3f7f8!important;background-image:none!important;color:#182c35!important}
+body.light #appShell .message-row:not(.mine) .message-bubble{background:#fff!important;color:#182c35!important;border-color:#dfe5e8!important}
+body.light #appShell .message-row.mine .message-bubble{background:#d9f2e9!important;color:#182c35!important;border-color:#c5e7d9!important}
+body.light #appShell .date-divider span{background:#e8eff0!important;color:#53656d!important;border-color:#dfe5e8!important}
+body.light #appShell .message-meta{color:#71838b!important}
+body.light #appShell .composer-wrap{background:#f0f5f5!important;color:#182c35!important;border-color:#dfe5e8!important}
+body.light #appShell .composer{background:#fff!important;color:#182c35!important;border-color:#dfe5e8!important}
+body.light #appShell #messageInput,body.light #appShell #messageInput::placeholder,body.light #appShell .composer .icon-button{color:#182c35!important}
+body:not(.light) #appShell .main-panel,body:not(.light) #appShell .conversation{--bg:#0d151d;--panel:#111e29;--panel-2:#172633;--line:rgba(208,226,239,.09);--muted:#8294a3;--text:#eaf1f6;--accent:#58d6b0;--accent-dark:#173d37;--bubble:#1b2b38;background-color:#0d151d!important;background-image:none!important;color:#eaf1f6!important}
+body:not(.light) #appShell .conversation-header{background:#111e29!important;color:#eaf1f6!important;border-color:rgba(208,226,239,.09)!important}
+body:not(.light) #appShell .conversation-header strong,body:not(.light) #appShell .conversation-header span,body:not(.light) #appShell .conversation-header button{color:#eaf1f6!important}
+body:not(.light) #appShell .conversation-header .icon-button{background:#172633!important;border-color:#263744!important;color:#eaf1f6!important}
+body:not(.light) #appShell .message-area{background:#0d151d!important;background-image:none!important;color:#eaf1f6!important}
+body:not(.light) #appShell .message-row:not(.mine) .message-bubble{background:#1b2b38!important;color:#eaf1f6!important;border-color:rgba(208,226,239,.12)!important}
+body:not(.light) #appShell .message-row.mine .message-bubble{background:#173d37!important;color:#eaf1f6!important;border-color:#58d6b026!important}
+body:not(.light) #appShell .date-divider span{background:#172633!important;color:#c2d0da!important;border-color:#263744!important}
+body:not(.light) #appShell .message-meta{color:#a5b5c1!important}
+body:not(.light) #appShell .composer-wrap{background:#111e29!important;color:#eaf1f6!important;border-color:rgba(208,226,239,.09)!important}
+body:not(.light) #appShell .composer{background:#172633!important;color:#eaf1f6!important;border-color:rgba(208,226,239,.12)!important}
+body:not(.light) #appShell #messageInput,body:not(.light) #appShell #messageInput::placeholder,body:not(.light) #appShell .composer .icon-button{color:#eaf1f6!important}
+body:not(.light) #appShell .conversation svg{stroke:currentColor!important}
