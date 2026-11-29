@@ -8,15 +8,13 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=workspace-route-20261129b">
+<link rel="stylesheet" href="style.css?v=workspace-clean-20261129c">
 </head>
 <body>
 <div class="auth-screen" id="authScreen"><div class="auth-card"><div class="brand-row auth-brand"><div class="brand-mark" aria-label="Lumcor emblem"><svg viewBox="0 0 48 48" role="img" aria-hidden="true"><path d="M24 3 29.2 17.2 45 13 34.8 24 45 35 29.2 30.8 24 45 18.8 30.8 3 35 13.2 24 3 13 18.8 17.2Z" fill="currentColor"/><circle cx="24" cy="24" r="5.4" fill="currentColor"/></svg></div><div class="brand-copy"><strong>Lumcor</strong><span>Stay connected</span></div></div><span class="eyebrow">YOUR PEOPLE. YOUR SPACE.</span><h1 id="authHeading">Welcome to Lumcor</h1><p id="authDescription">Sign in to continue to your conversations.</p><form id="authForm"><div id="signupNameWrap" class="auth-field hidden"><label for="signupName">Display name</label><input id="signupName" class="text-field" maxlength="32" autocomplete="name" placeholder="Your name"></div><div class="auth-field"><label for="authEmail">Email address</label><input id="authEmail" class="text-field" type="email" autocomplete="email" required placeholder="you@example.com"></div><div class="auth-field"><label for="authPassword">Password</label><input id="authPassword" class="text-field" type="password" minlength="8" autocomplete="current-password" required placeholder="At least 8 characters"></div><div id="signupConfirmWrap" class="auth-field hidden"><label for="authPasswordConfirm">Confirm password</label><input id="authPasswordConfirm" class="text-field" type="password" minlength="8" autocomplete="new-password" placeholder="Enter your password again"></div><button class="primary-button auth-submit" id="authSubmit" type="submit">Sign in <span>→</span></button></form><p class="auth-switch"><span id="authSwitchText">New to Lumcor?</span> <button type="button" id="authModeButton">Create an account</button></p><p class="auth-feedback" id="authFeedback" role="status"></p><p class="auth-privacy">Use an email address you control. Never share your password or verification codes.</p></div></div>
 <div class="app-shell hidden" id="appShell">
 <nav class="app-rail" aria-label="Lumcor navigation">
-<button class="rail-button" data-view="workspace" aria-label="Workspace" title="Workspace">⌂</button><button class="rail-button" data-view="careers" aria-label="Careers" title="Careers">▣</button><button class="rail-button" data-view="services" aria-label="Services" title="Services">◇</button><button class="rail-button" data-view="education" aria-label="Education" title="Education">⌘</button><button class="rail-button" data-view="business" aria-label="Business" title="Business">▥</button><button class="rail-button" data-view="organiser" aria-label="Organiser" title="Organiser">◷</button><button class="rail-button" data-view="studio" aria-label="Studio" title="Studio">✦</button><button class="rail-button rail-create" id="newChatButton" aria-label="New conversation" title="New conversation">＋</button>
-<button class="rail-button active" data-view="chats" aria-label="Chats" title="Chats"><svg viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v9a2.5 2.5 0 0 1-2.5 2.5H10l-5 4v-4.5a2.5 2.5 0 0 1-1-2Z"/><path d="M8 8h8M8 12h6"/></svg></button>
-<button class="rail-button" data-view="connect" aria-label="Connect" title="Connect"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><circle cx="17" cy="10" r="2.5"/><path d="M3 19c.5-3 2.5-4.8 6-4.8 2.2 0 3.8.7 4.8 2M14 15c3.8-.5 6 1.2 6.5 4"/></svg></button>
+<button class="rail-button" data-view="workspace" aria-label="Workspace" title="Workspace">⌂</button><button class="rail-button" data-view="careers" aria-label="Careers" title="Careers">▣</button><button class="rail-button" data-view="services" aria-label="Services" title="Services">◇</button><button class="rail-button" data-view="education" aria-label="Education" title="Education">⌘</button><button class="rail-button" data-view="business" aria-label="Business" title="Business">▥</button><button class="rail-button" data-view="organiser" aria-label="Organiser" title="Organiser">◷</button><button class="rail-button" data-view="studio" aria-label="Studio" title="Studio">✦</button><button class="rail-button" data-view="connect" aria-label="Connect" title="Connect"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><circle cx="17" cy="10" r="2.5"/><path d="M3 19c.5-3 2.5-4.8 6-4.8 2.2 0 3.8.7 4.8 2M14 15c3.8-.5 6 1.2 6.5 4"/></svg></button>
 <button class="rail-button" data-view="status" aria-label="Status" title="Status"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5.8"/><path d="M12 9v6m-3-3h6"/></svg></button>
 <button class="rail-button" data-view="groups" aria-label="Groups" title="Groups"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="8" height="7" rx="2"/><rect x="13" y="4" width="8" height="7" rx="2"/><rect x="3" y="13" width="8" height="7" rx="2"/><rect x="13" y="13" width="8" height="7" rx="2"/></svg></button>
 <button class="rail-button" data-view="calls" aria-label="Calls" title="Calls"><svg viewBox="0 0 24 24"><path d="M7 3.8 10 7l-2 2.2a15 15 0 0 0 6.8 6.8L17 14l3.2 3-.8 3a2 2 0 0 1-2.2 1.4A18.5 18.5 0 0 1 2.6 6.8 2 2 0 0 1 4 4.6Z"/></svg></button>
@@ -40,61 +38,11 @@
 <div class="chat-list" id="chatList"></div>
 <div class="sidebar-footer"><span class="online-dot" id="onlineDot"></span> <span id="connectionLabel">Lumcor preview</span> <span class="footer-version">v0.1</span></div>
 </aside>
-<main class="main-panel">
-<header class="topbar">
-<button class="icon-button menu-button" id="openSidebar" aria-label="Open chats">☰</button>
-<div class="topbar-title"><span class="eyebrow">YOUR SPACE</span><strong id="topbarTitle">Messages</strong></div>
-<div class="topbar-actions"><button class="icon-button" id="themeButton" aria-label="Toggle theme">☾</button></div>
-</header>
-<section class="welcome-panel whatsapp-empty-state" id="welcomePanel"><div class="empty-chat-icon"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M10 13h44a5 5 0 0 1 5 5v28a5 5 0 0 1-5 5H25L10 61V18a5 5 0 0 1 5-5Z"/><path d="M21 27h23M21 38h17"/></svg></div><h1>No chat selected</h1><div class="encryption-note"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg><span>Your personal messages stay private on Lumcor.</span></div></section>
-<section class="conversation hidden" id="conversation">
-<header class="conversation-header">
-<div class="conversation-person"><button class="icon-button conversation-back" id="conversationBack" aria-label="Back to chats">‹</button><div class="avatar" id="activeAvatar">A</div><div><strong id="activeName">Contact</strong><span id="activePresence">offline</span></div></div>
-<div class="conversation-tools"><button class="icon-button" id="callButton" aria-label="Call">⌕</button><button class="icon-button" id="conversationInfo" aria-label="Conversation information">ⓘ</button><button class="icon-button" id="conversationMenu" aria-label="More options">•••</button></div>
-</header>
-<div class="message-area" id="messageArea"><div class="date-divider"><span>TODAY</span></div></div>
-<div class="composer-wrap">
-<div class="composer" id="composer">
-<button class="icon-button attach-button" id="attachButton" aria-label="Attach files">＋</button>
-<button class="icon-button sticker-button" id="stickerButton" aria-label="Choose a sticker">☺</button>
-<textarea id="messageInput" rows="1" placeholder="Write a message..." aria-label="Write a message"></textarea>
-<button class="send-button" id="sendButton" aria-label="Send message">➤</button>
-</div>
-<div class="sticker-picker hidden" id="stickerPicker" aria-label="Stickers"><button type="button" data-sticker="😀" aria-label="Send 😀">😀</button><button type="button" data-sticker="😂" aria-label="Send 😂">😂</button><button type="button" data-sticker="🥹" aria-label="Send 🥹">🥹</button><button type="button" data-sticker="😍" aria-label="Send 😍">😍</button><button type="button" data-sticker="😎" aria-label="Send 😎">😎</button><button type="button" data-sticker="😭" aria-label="Send 😭">😭</button><button type="button" data-sticker="🙌" aria-label="Send 🙌">🙌</button><button type="button" data-sticker="👏" aria-label="Send 👏">👏</button><button type="button" data-sticker="🙏" aria-label="Send 🙏">🙏</button><button type="button" data-sticker="❤️" aria-label="Send ❤️">❤️</button><button type="button" data-sticker="🔥" aria-label="Send 🔥">🔥</button><button type="button" data-sticker="🎉" aria-label="Send 🎉">🎉</button><button type="button" data-sticker="👍" aria-label="Send 👍">👍</button><button type="button" data-sticker="👀" aria-label="Send 👀">👀</button><button type="button" data-sticker="🤝" aria-label="Send 🤝">🤝</button><button type="button" data-sticker="💯" aria-label="Send 💯">💯</button><button type="button" data-sticker="✨" aria-label="Send ✨">✨</button><button type="button" data-sticker="🥳" aria-label="Send 🥳">🥳</button><button type="button" data-sticker="🤔" aria-label="Send 🤔">🤔</button><button type="button" data-sticker="💚" aria-label="Send 💚">💚</button><button type="button" data-sticker="🌟" aria-label="Send 🌟">🌟</button><button type="button" data-sticker="🚀" aria-label="Send 🚀">🚀</button><button type="button" data-sticker="🫶" aria-label="Send 🫶">🫶</button><button type="button" data-sticker="😅" aria-label="Send 😅">😅</button></div><input id="attachmentInput" type="file" hidden accept="image/jpeg,image/png,image/webp,image/gif,image/avif,video/mp4,video/webm,video/quicktime,audio/mpeg,audio/mp4,audio/aac,audio/ogg,audio/wav,audio/webm,application/pdf,application/zip,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document,application/vnd.ms-excel,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,application/vnd.ms-powerpoint,application/vnd.openxmlformats-officedocument.presentationml.presentation,text/plain"><div class="composer-hint" id="composerHint">Enter to send · Shift + Enter for a new line</div>
-</div>
-</section>
-<section class="utility-view hidden" id="utilityView"></section>
-</main>
-</div>
-<nav class="mobile-bottom-nav" id="mobileBottomNav" aria-label="Main navigation">
-<button class="mobile-nav-item active" data-view="workspace"><svg viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v9a2.5 2.5 0 0 1-2.5 2.5H10l-5 4v-4.5a2.5 2.5 0 0 1-1-2Z"/><path d="M8 8h8M8 12h6"/></svg><span>Workspace</span></button>
-<button class="mobile-nav-item" data-view="marketplace"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5.8"/><path d="M12 9v6m-3-3h6"/></svg><span>Marketing</span></button>
-<button class="mobile-nav-item" data-view="careers"><svg viewBox="0 0 24 24"><circle cx="8" cy="8" r="3"/><circle cx="16" cy="8" r="3"/><path d="M2 19c.4-3 2.4-5 6-5m14 5c-.4-3-2.4-5-6-5M8 19c.4-3 2.4-5 4-5s3.6 2 4 5"/></svg><span>Careers</span></button>
-<button class="mobile-nav-item" data-view="services"><svg viewBox="0 0 24 24"><path d="M7 3.8 10 7l-2 2.2a15 15 0 0 0 6.8 6.8L17 14l3.2 3-.8 3a2 2 0 0 1-2.2 1.4A18.5 18.5 0 0 1 2.6 6.8 2 2 0 0 1 4 4.6Z"/></svg><span>Services</span></button>
-<button class="mobile-nav-item" data-view="marketplace"><svg viewBox="0 0 24 24"><path d="M4 8h16l-1 12H5L4 8Z"/><path d="M8 9V6a4 4 0 0 1 8 0v3"/></svg><span>Connect</span></button>
-</nav>
-<div class="message-action-menu hidden" id="messageActionMenu" role="menu" aria-label="Message actions"></div>
+<main class="main-panel"><header class="topbar"><button class="icon-button menu-button" id="openSidebar" aria-label="Open navigation">☰</button><div class="topbar-title"><span class="eyebrow">YOUR SPACE</span><strong id="topbarTitle">Lumcor</strong></div><div class="topbar-actions"><button class="icon-button" id="themeButton" aria-label="Toggle theme">☾</button></div></header><section class="utility-view" id="utilityView"></section></main></div>
+
 <div class="toast" id="toast" role="status"></div>
-<dialog class="modal" id="newChatModal" aria-labelledby="modalTitle">
-<form id="newChatForm" novalidate>
-<div class="modal-heading"><div><span class="eyebrow">MAKE A CONNECTION</span><h2 id="modalTitle">Start a chat</h2></div><button class="icon-button" id="closeNewChatModal" type="button" aria-label="Close">×</button></div>
-<label class="field-label" id="contactNameLabel" for="contactName">Lumcor username</label><input class="text-field" id="contactName" maxlength="40" placeholder="Enter their username" autocomplete="off" required>
-<label class="field-label" for="contactAbout">Short description <span>optional</span></label><input class="text-field" id="contactAbout" maxlength="70" placeholder="What should people know?">
-<p class="modal-feedback" id="newChatFeedback" role="status" aria-live="polite"></p>
-<div class="modal-actions"><button class="secondary-button" id="cancelNewChatButton" type="button">Cancel</button><button class="primary-button" id="createChatButton" type="submit">Create <span>→</span></button></div>
-</form>
-</dialog>
-<dialog class="modal" id="settingsModal">
-<form method="dialog">
-<div class="modal-heading"><div><span class="eyebrow">PERSONALISE LUMCOR</span><h2>Settings</h2></div><button class="icon-button" value="cancel" aria-label="Close">×</button></div>
-<label class="field-label" for="displayNameInput">Display name</label><input class="text-field" id="displayNameInput" maxlength="32" placeholder="Your name">
-<div class="settings-row"><div><strong>Appearance</strong><span>Switch between light and dark themes</span></div><button class="secondary-button" id="settingsThemeButton" type="button">Toggle theme</button></div>
-<label class="field-label" for="usernameInput">Your username</label><input class="text-field" id="usernameInput" maxlength="24" placeholder="username">
-<div class="settings-row"><div><strong>Account</strong><span>Sign out of this device</span></div><button class="danger-button" id="signOutButton" type="button">Sign out</button></div>
-<p class="settings-disclaimer">Previously loaded conversations are available offline. Sending messages and publishing or viewing statuses require an internet connection.</p>
-<div class="modal-actions"><button class="secondary-button" value="cancel">Close</button><button class="primary-button" id="saveSettingsButton" value="default">Save changes <span>→</span></button></div>
-</form>
-</dialog>
+
+
 
 <script src="main.js?v=workspace-route-20261129b" defer></script>
 </body>
