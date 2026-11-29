@@ -516,3 +516,5 @@ html,body,body.platform-mode,body.platform-mode #appShell,body.platform-mode #ap
 
 #appShell.hidden{display:none!important}
 #authScreen.hidden{display:none!important}
+
+.lr-brand-symbol,.lr-showcase-logo{background:#f4f4f5!important;color:#090a0c!important;border:1px solid #333!important;box-shadow:none!important}.lr-brand-symbol{display:grid!important;place-items:center!important}.lumcor-symbol-svg{display:block;width:72%;height:72%;color:#090a0c;fill:currentColor}.lr-visual-core{background:#f4f4f5!important;color:#08090b!important;border:1px solid #fff!important;box-shadow:0 0 45px #ffffff22!important}.lr-visual-core .lumcor-symbol-svg{width:68%;height:68%}.lr-showcase-logo{display:grid!important;place-items:center!important;border-radius:50%!important;background:#f5f5f5!important;color:#08090b!important}.lr-showcase-logo .lumcor-symbol-svg{width:65%;height:65%}.lr-brand-symbol .lumcor-symbol-svg{width:85%;height:85%}.lr-visual-core .lumcor-symbol-svg path:last-child{display:none}
